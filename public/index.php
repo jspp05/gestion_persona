@@ -8,8 +8,11 @@ require_once "../clases/personas.php";
     $persona1->saludar();
 
 
-    $persona2=new personas("Sebastian", 25, "sebastian.parrilla@example.com", "Parrilla");
+    $persona2=new personas("Sebastian", 25, "sebastian.parrilla@example.com <br>", "Parrilla");
 
     $persona2->saludar();
 
+
+    $carro1=new carro("Lamborghini", "urus", "azul");
+    $carro1->mostrarInformacion();
 ?>
