@@ -2,17 +2,21 @@
 
 require_once "personas.php";
 
-class Estudiante extends personas
+class Estudiante extends Persona
 {
+    private $programa;
+
+    public function __construct($nombre, $edad, $apellido, $correo, $programa)
+    {
+        parent::__construct($nombre, $edad, $apellido, $correo);
+
+        $this->programa = $programa;
+    }
+
     public function saludar()
     {
-        parent::saludar();
-        echo " y soy estudiante";
+        return parent::saludar().
+        " y estoy en el programa " .
+        $this->programa;
     }
 }
-
-
-
-
-
-?>
